@@ -1,0 +1,82 @@
+{
+  "creator": "Yosys 0.56+186 (git sha1 51eaaffe0, x86_64-w64-mingw32-g++ 13.2.1 -O3)",
+  "modules": {
+    "OR_gate": {
+      "attributes": {
+        "hdlname": "OR_gate",
+        "top": "00000000000000000000000000000001",
+        "src": "OR_gate.v:1.1-9.10"
+      },
+      "ports": {
+        "IN1": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "IN2": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "OUT1": {
+          "direction": "output",
+          "bits": [ 4 ]
+        }
+      },
+      "cells": {
+        "$or$OR_gate.v:8$1": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "OR_gate.v:8.17-8.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 3 ],
+            "Y": [ 4 ]
+          }
+        }
+      },
+      "netnames": {
+        "IN1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "OR_gate.v:2.11-2.14"
+          }
+        },
+        "IN2": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "OR_gate.v:3.11-3.14"
+          }
+        },
+        "OUT1": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "OR_gate.v:4.11-4.15"
+          }
+        },
+        "n1_o": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "OR_gate.v:5.8-5.12"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "creator": "Yosys 0.56+186 (git sha1 51eaaffe0, x86_64-w64-mingw32-g++ 13.2.1 -O3)",
+  "modules": {
+    "ChemicalSafety_Structural": {
+      "attributes": {
+        "hdlname": "ChemicalSafety_Structural",
+        "top": "00000000000000000000000000000001",
+        "src": "ChemicalSafety_Structural.v:30.1-128.10"
+      },
+      "ports": {
+        "IN_T": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "IN_P": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "IN_L": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "IN_M": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "OUT_A": {
+          "direction": "output",
+          "bits": [ 6 ]
+        },
+        "OUT_V": {
+          "direction": "output",
+          "bits": [ 7 ]
+        }
+      },
+      "cells": {
+        "u1": {
+          "hide_name": 0,
+          "type": "and2_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "ChemicalSafety_Structural.v:76.13-79.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 2 ],
+            "in2": [ 4 ],
+            "out1": [ 8 ]
+          }
+        },
+        "u2": {
+          "hide_name": 0,
+          "type": "or2_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "ChemicalSafety_Structural.v:83.12-86.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 5 ],
+            "in2": [ 3 ],
+            "out1": [ 9 ]
+          }
+        },
+        "u3": {
+          "hide_name": 0,
+          "type": "or2_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "ChemicalSafety_Structural.v:90.12-93.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 8 ],
+            "in2": [ 9 ],
+            "out1": [ 7 ]
+          }
+        },
+        "u4": {
+          "hide_name": 0,
+          "type": "inv_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "ChemicalSafety_Structural.v:97.12-99.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 5 ],
+            "out1": [ 10 ]
+          }
+        },
+        "u5": {
+          "hide_name": 0,
+          "type": "and2_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "ChemicalSafety_Structural.v:103.13-106.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 4 ],
+            "in2": [ 10 ],
+            "out1": [ 11 ]
+          }
+        },
+        "u6": {
+          "hide_name": 0,
+          "type": "and2_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "ChemicalSafety_Structural.v:110.13-113.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 2 ],
+            "in2": [ 3 ],
+            "out1": [ 12 ]
+          }
+        },
+        "u7": {
+          "hide_name": 0,
+          "type": "and2_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "ChemicalSafety_Structural.v:117.13-120.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 10 ],
+            "in2": [ 12 ],
+            "out1": [ 13 ]
+          }
+        },
+        "u8": {
+          "hide_name": 0,
+          "type": "or2_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "ChemicalSafety_Structural.v:124.12-127.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 11 ],
+            "in2": [ 13 ],
+            "out1": [ 6 ]
+          }
+        }
+      },
+      "netnames": {
+        "IN_L": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:33.11-33.15"
+          }
+        },
+        "IN_M": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:34.11-34.15"
+          }
+        },
+        "IN_P": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:32.11-32.15"
+          }
+        },
+        "IN_T": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:31.11-31.15"
+          }
+        },
+        "OUT_A": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:35.11-35.16"
+          }
+        },
+        "OUT_V": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:36.11-36.16"
+          }
+        },
+        "s1": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:37.8-37.10"
+          }
+        },
+        "s2": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:38.8-38.10"
+          }
+        },
+        "s3": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:39.8-39.10"
+          }
+        },
+        "s4": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:40.8-40.10"
+          }
+        },
+        "s5": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:41.8-41.10"
+          }
+        },
+        "s6": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:42.8-42.10"
+          }
+        },
+        "u1_n2": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:43.8-43.13"
+          }
+        },
+        "u1_out1": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:44.8-44.15"
+          }
+        },
+        "u2_n5": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:45.8-45.13"
+          }
+        },
+        "u2_out1": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:46.8-46.15"
+          }
+        },
+        "u3_n8": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:47.8-47.13"
+          }
+        },
+        "u3_out1": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:48.8-48.15"
+          }
+        },
+        "u4_n11": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:49.8-49.14"
+          }
+        },
+        "u4_out1": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:50.8-50.15"
+          }
+        },
+        "u5_n14": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:51.8-51.14"
+          }
+        },
+        "u5_out1": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:52.8-52.15"
+          }
+        },
+        "u6_n17": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:53.8-53.14"
+          }
+        },
+        "u6_out1": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:54.8-54.15"
+          }
+        },
+        "u7_n20": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:55.8-55.14"
+          }
+        },
+        "u7_out1": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:56.8-56.15"
+          }
+        },
+        "u8_n23": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:57.8-57.14"
+          }
+        },
+        "u8_out1": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:58.8-58.15"
+          }
+        }
+      }
+    },
+    "and2_gate": {
+      "attributes": {
+        "hdlname": "and2_gate",
+        "src": "ChemicalSafety_Structural.v:20.1-28.10"
+      },
+      "ports": {
+        "in1": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "in2": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "out1": {
+          "direction": "output",
+          "bits": [ 4 ]
+        }
+      },
+      "cells": {
+        "$and$ChemicalSafety_Structural.v:27$1": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:27.18-27.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 3 ],
+            "Y": [ 4 ]
+          }
+        }
+      },
+      "netnames": {
+        "in1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:21.11-21.14"
+          }
+        },
+        "in2": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:22.11-22.14"
+          }
+        },
+        "n27_o": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:24.8-24.13"
+          }
+        },
+        "out1": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:23.11-23.15"
+          }
+        }
+      }
+    },
+    "inv_gate": {
+      "attributes": {
+        "hdlname": "inv_gate",
+        "src": "ChemicalSafety_Structural.v:1.1-8.10"
+      },
+      "ports": {
+        "in1": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "out1": {
+          "direction": "output",
+          "bits": [ 3 ]
+        }
+      },
+      "cells": {
+        "$not$ChemicalSafety_Structural.v:7$3": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:7.18-7.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "Y": [ 3 ]
+          }
+        }
+      },
+      "netnames": {
+        "in1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:2.11-2.14"
+          }
+        },
+        "n31_o": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:4.8-4.13"
+          }
+        },
+        "out1": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:3.11-3.15"
+          }
+        }
+      }
+    },
+    "or2_gate": {
+      "attributes": {
+        "hdlname": "or2_gate",
+        "src": "ChemicalSafety_Structural.v:10.1-18.10"
+      },
+      "ports": {
+        "in1": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "in2": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "out1": {
+          "direction": "output",
+          "bits": [ 4 ]
+        }
+      },
+      "cells": {
+        "$or$ChemicalSafety_Structural.v:17$2": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:17.18-17.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 3 ],
+            "Y": [ 4 ]
+          }
+        }
+      },
+      "netnames": {
+        "in1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:11.11-11.14"
+          }
+        },
+        "in2": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:12.11-12.14"
+          }
+        },
+        "n29_o": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:14.8-14.13"
+          }
+        },
+        "out1": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "ChemicalSafety_Structural.v:13.11-13.15"
+          }
+        }
+      }
+    }
+  }
+}

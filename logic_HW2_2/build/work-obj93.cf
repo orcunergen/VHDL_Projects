@@ -1,0 +1,13 @@
+v 4
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW2_2\" "ChemicalSafety_Structural.vhd" "9f9ed0aae2ab67a28021cb7f376b5db987c068dc" "20251115211345.383":
+  entity chemicalsafety_structural at 1( 0) + 0 on 11;
+  architecture structural of chemicalsafety_structural at 13( 313) + 0 on 12;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW2_2\" "AND2_gate.vhd" "975350a87123ff0d7dbb93142755cae34a6fa283" "20251115211345.383":
+  entity and2_gate at 1( 0) + 0 on 13;
+  architecture behavioral3 of and2_gate at 10( 189) + 0 on 14;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW2_2\" "INV_gate.vhd" "561cf81739894e2824c50b4b4c54bb72e1f78289" "20251115211345.383":
+  entity inv_gate at 1( 0) + 0 on 17;
+  architecture behavioral4 of inv_gate at 9( 163) + 0 on 18;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW2_2\" "OR2_gate.vhd" "6f09237385455926974cac2db7ab27fa4a77fcaf" "20251115211345.383":
+  entity or2_gate at 1( 0) + 0 on 15;
+  architecture behavioral2 of or2_gate at 10( 187) + 0 on 16;

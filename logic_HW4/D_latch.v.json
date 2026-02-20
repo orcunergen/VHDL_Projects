@@ -1,0 +1,760 @@
+{
+  "creator": "Yosys 0.56+186 (git sha1 51eaaffe0, x86_64-w64-mingw32-g++ 13.2.1 -O3)",
+  "modules": {
+    "D_latch": {
+      "attributes": {
+        "hdlname": "D_latch",
+        "top": "00000000000000000000000000000001",
+        "src": "D_latch.v:132.1-171.10"
+      },
+      "ports": {
+        "IN_D": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "IN_E": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "OUT_Q": {
+          "direction": "output",
+          "bits": [ 4 ]
+        },
+        "OUT_notQ": {
+          "direction": "output",
+          "bits": [ 5 ]
+        }
+      },
+      "cells": {
+        "u1": {
+          "hide_name": 0,
+          "type": "inv_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "D_latch.v:157.12-159.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 2 ],
+            "out1": [ 6 ]
+          }
+        },
+        "u2": {
+          "hide_name": 0,
+          "type": "sr_latch",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "D_latch.v:165.12-170.28"
+          },
+          "port_directions": {
+            "in_e": "input",
+            "in_real_r": "input",
+            "in_real_s": "input",
+            "out_notq": "output",
+            "out_q": "output"
+          },
+          "connections": {
+            "in_e": [ 3 ],
+            "in_real_r": [ 6 ],
+            "in_real_s": [ 2 ],
+            "out_notq": [ 5 ],
+            "out_q": [ 4 ]
+          }
+        }
+      },
+      "netnames": {
+        "IN_D": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "D_latch.v:133.11-133.15"
+          }
+        },
+        "IN_E": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "D_latch.v:134.11-134.15"
+          }
+        },
+        "OUT_Q": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:135.11-135.16"
+          }
+        },
+        "OUT_notQ": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:136.11-136.19"
+          }
+        },
+        "s1": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:137.8-137.10"
+          }
+        },
+        "s2": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:138.8-138.10"
+          }
+        },
+        "s3": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:139.8-139.10"
+          }
+        },
+        "u1_n2": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:140.8-140.13"
+          }
+        },
+        "u1_out1": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:141.8-141.15"
+          }
+        },
+        "u2_n5": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:142.8-142.13"
+          }
+        },
+        "u2_n6": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:143.8-143.13"
+          }
+        },
+        "u2_out_notq": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:145.8-145.19"
+          }
+        },
+        "u2_out_q": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:144.8-144.16"
+          }
+        }
+      }
+    },
+    "inv_gate": {
+      "attributes": {
+        "hdlname": "inv_gate",
+        "src": "D_latch.v:123.1-130.10"
+      },
+      "ports": {
+        "in1": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "out1": {
+          "direction": "output",
+          "bits": [ 3 ]
+        }
+      },
+      "cells": {
+        "$not$D_latch.v:129$1": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "D_latch.v:129.18-129.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "Y": [ 3 ]
+          }
+        }
+      },
+      "netnames": {
+        "in1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "D_latch.v:124.11-124.14"
+          }
+        },
+        "n12_o": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "D_latch.v:126.8-126.13"
+          }
+        },
+        "out1": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "D_latch.v:125.11-125.15"
+          }
+        }
+      }
+    },
+    "nand_gate": {
+      "attributes": {
+        "hdlname": "nand_gate",
+        "src": "D_latch.v:56.1-67.10"
+      },
+      "ports": {
+        "in1": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "in2": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "out1": {
+          "direction": "output",
+          "bits": [ 4 ]
+        }
+      },
+      "cells": {
+        "$and$D_latch.v:64$2": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "D_latch.v:64.18-64.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 3 ],
+            "Y": [ 5 ]
+          }
+        },
+        "$not$D_latch.v:66$3": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "D_latch.v:66.18-66.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "Y": [ 4 ]
+          }
+        }
+      },
+      "netnames": {
+        "in1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "D_latch.v:57.11-57.14"
+          }
+        },
+        "in2": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "D_latch.v:58.11-58.14"
+          }
+        },
+        "n28_o": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:60.8-60.13"
+          }
+        },
+        "n29_o": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:61.8-61.13"
+          }
+        },
+        "out1": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:59.11-59.15"
+          }
+        }
+      }
+    },
+    "sr_latch": {
+      "attributes": {
+        "hdlname": "sr_latch",
+        "src": "D_latch.v:69.1-121.10"
+      },
+      "ports": {
+        "in_real_s": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "in_real_r": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "in_e": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "out_q": {
+          "direction": "output",
+          "bits": [ 5 ]
+        },
+        "out_notq": {
+          "direction": "output",
+          "bits": [ 6 ]
+        }
+      },
+      "cells": {
+        "u1": {
+          "hide_name": 0,
+          "type": "nand_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "D_latch.v:100.13-103.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 2 ],
+            "in2": [ 4 ],
+            "out1": [ 7 ]
+          }
+        },
+        "u2": {
+          "hide_name": 0,
+          "type": "nand_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "D_latch.v:107.13-110.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 3 ],
+            "in2": [ 4 ],
+            "out1": [ 8 ]
+          }
+        },
+        "u3": {
+          "hide_name": 0,
+          "type": "srlatch_withoutc",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "D_latch.v:116.20-120.28"
+          },
+          "port_directions": {
+            "in_r": "input",
+            "in_s": "input",
+            "out_notq": "output",
+            "out_q": "output"
+          },
+          "connections": {
+            "in_r": [ 8 ],
+            "in_s": [ 7 ],
+            "out_notq": [ 6 ],
+            "out_q": [ 5 ]
+          }
+        }
+      },
+      "netnames": {
+        "in_e": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:72.11-72.15"
+          }
+        },
+        "in_real_r": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "D_latch.v:71.11-71.20"
+          }
+        },
+        "in_real_s": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "D_latch.v:70.11-70.20"
+          }
+        },
+        "out_notq": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:74.11-74.19"
+          }
+        },
+        "out_q": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:73.11-73.16"
+          }
+        },
+        "s1": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "D_latch.v:75.8-75.10"
+          }
+        },
+        "s2": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "D_latch.v:76.8-76.10"
+          }
+        },
+        "s3": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:77.8-77.10"
+          }
+        },
+        "s4": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:78.8-78.10"
+          }
+        },
+        "u1_n15": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "D_latch.v:79.8-79.14"
+          }
+        },
+        "u1_out1": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "D_latch.v:80.8-80.15"
+          }
+        },
+        "u2_n18": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "D_latch.v:81.8-81.14"
+          }
+        },
+        "u2_out1": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "D_latch.v:82.8-82.15"
+          }
+        },
+        "u3_n21": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:83.8-83.14"
+          }
+        },
+        "u3_n22": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:84.8-84.14"
+          }
+        },
+        "u3_out_notq": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:86.8-86.19"
+          }
+        },
+        "u3_out_q": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:85.8-85.16"
+          }
+        }
+      }
+    },
+    "srlatch_withoutc": {
+      "attributes": {
+        "hdlname": "srlatch_withoutc",
+        "src": "D_latch.v:1.1-54.10"
+      },
+      "ports": {
+        "in_s": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "in_r": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "out_q": {
+          "direction": "output",
+          "bits": [ 4 ]
+        },
+        "out_notq": {
+          "direction": "output",
+          "bits": [ 5 ]
+        }
+      },
+      "cells": {
+        "u1": {
+          "hide_name": 0,
+          "type": "inv_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "D_latch.v:31.12-33.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 2 ],
+            "out1": [ 6 ]
+          }
+        },
+        "u2": {
+          "hide_name": 0,
+          "type": "inv_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "D_latch.v:37.12-39.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 3 ],
+            "out1": [ 7 ]
+          }
+        },
+        "u3": {
+          "hide_name": 0,
+          "type": "nand_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "D_latch.v:43.13-46.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 6 ],
+            "in2": [ 5 ],
+            "out1": [ 4 ]
+          }
+        },
+        "u4": {
+          "hide_name": 0,
+          "type": "nand_gate",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "D_latch.v:50.13-53.20"
+          },
+          "port_directions": {
+            "in1": "input",
+            "in2": "input",
+            "out1": "output"
+          },
+          "connections": {
+            "in1": [ 7 ],
+            "in2": [ 4 ],
+            "out1": [ 5 ]
+          }
+        }
+      },
+      "netnames": {
+        "in_r": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "D_latch.v:3.11-3.15"
+          }
+        },
+        "in_s": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "D_latch.v:2.11-2.15"
+          }
+        },
+        "out_notq": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:5.11-5.19"
+          }
+        },
+        "out_q": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:4.11-4.16"
+          }
+        },
+        "s1": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:6.8-6.10"
+          }
+        },
+        "s2": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "D_latch.v:7.8-7.10"
+          }
+        },
+        "s3": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:8.8-8.10"
+          }
+        },
+        "s4": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:9.8-9.10"
+          }
+        },
+        "u1_n32": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:10.8-10.14"
+          }
+        },
+        "u1_out1": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "D_latch.v:11.8-11.15"
+          }
+        },
+        "u2_n35": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "D_latch.v:12.8-12.14"
+          }
+        },
+        "u2_out1": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "D_latch.v:13.8-13.15"
+          }
+        },
+        "u3_n38": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:14.8-14.14"
+          }
+        },
+        "u3_out1": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "D_latch.v:15.8-15.15"
+          }
+        },
+        "u4_n41": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:16.8-16.14"
+          }
+        },
+        "u4_out1": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "D_latch.v:17.8-17.15"
+          }
+        }
+      }
+    }
+  }
+}

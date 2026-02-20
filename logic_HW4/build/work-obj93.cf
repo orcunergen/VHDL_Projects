@@ -1,0 +1,43 @@
+v 4
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "D_latch.vhd" "aa2412fed02b646fd9db7eaccefffaf2b40e7b99" "20251226110348.749":
+  entity d_latch at 1( 0) + 0 on 4;
+  architecture structural13 of d_latch at 11( 218) + 0 on 4;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "INV_gate.vhd" "561cf81739894e2824c50b4b4c54bb72e1f78289" "20251226110348.809":
+  entity inv_gate at 1( 0) + 0 on 15;
+  architecture behavioral4 of inv_gate at 9( 163) + 0 on 16;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "NAND_gate.vhd" "d1a0cf42667ea4431d72285c982f0c20647742f8" "20251226110348.809":
+  entity nand_gate at 1( 0) + 0 on 19;
+  architecture behavioral of nand_gate at 10( 183) + 0 on 20;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "SRlatch_withoutC.vhd" "59ea73dd9f4df5f9abd14a1736eb614f4b653842" "20251226110348.809":
+  entity srlatch_withoutc at 1( 0) + 0 on 21;
+  architecture structural of srlatch_withoutc at 11( 234) + 0 on 22;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "SRlatch_withoutC_tb.vhd" "bae3b824962950318976e35d71ed9be1d06ea9ad" "20251226110348.750":
+  entity srlatch_withoutc_tb at 1( 0) + 0 on 4;
+  architecture behavior3 of srlatch_withoutc_tb at 7( 106) + 0 on 4;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "SR_latch.vhd" "7bec3611e9e5630071b6b26e5a82422a21f9eb14" "20251226110348.750":
+  entity sr_latch at 1( 0) + 0 on 4;
+  architecture structural12 of sr_latch at 12( 258) + 0 on 4;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "SR_latch_tb.vhd" "fd8a3865f55d0eb36f1b2aa0e828d9f2120bf742" "20251226110348.750":
+  entity sr_latch_tb at 1( 0) + 0 on 4;
+  architecture behavior13 of sr_latch_tb at 7( 90) + 0 on 4;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "D_latch_tb.vhd" "0c4c840200aadae66957e5c1c0c7ea0cb0edf87d" "20251226110348.750":
+  entity d_latch_tb at 1( 0) + 0 on 4;
+  architecture behavior14 of d_latch_tb at 7( 88) + 0 on 4;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "D_ff.vhd" "422a4fc06c0a50deb59500b167761b8d51f47a6a" "20251226110348.750":
+  entity d_ff at 1( 0) + 0 on 4;
+  architecture structural14 of d_ff at 11( 210) + 0 on 4;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "D_ff_tb.vhd" "b6c0d86edfc8e204ae8da8e916d144cf29f8ebc2" "20251226110348.750":
+  entity d_ff_tb at 1( 0) + 0 on 4;
+  architecture behavior15 of d_ff_tb at 7( 82) + 0 on 4;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "JK_latch.vhd" "be55f0b2a4d90146fbfd078ffddd6542bd333745" "20251226110348.809":
+  entity jk_latch at 1( 0) + 0 on 17;
+  architecture structural16 of jk_latch at 12( 248) + 0 on 18;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "JK_latch_tb.vhd" "9a91244f1c44956e085b05b7f0e1803eb8620de1" "20251226110348.750":
+  entity jk_latch_tb at 1( 0) + 0 on 4;
+  architecture behavior16 of jk_latch_tb at 7( 90) + 0 on 4;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "JK_ff.vhd" "44be7596ab432dd72b79d5d211dd8bea09088a71" "20251226110348.809":
+  entity jk_ff at 1( 0) + 0 on 13;
+  architecture structural17 of jk_ff at 12( 243) + 0 on 14;
+file "C:\Users\orcun\OneWareStudio\Projects\logic_HW4\" "JK_ff_tb.vhd" "c997e51da20e48d939daac737452c014de0e12f4" "20251226110348.809":
+  entity jk_ff_tb at 1( 0) + 0 on 11;
+  architecture behavior18 of jk_ff_tb at 7( 84) + 0 on 12;

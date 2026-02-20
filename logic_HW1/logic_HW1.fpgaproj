@@ -1,0 +1,20 @@
+{
+  "Include": [
+    "*.vhd",
+    "*.vhdl",
+    "*.v",
+    "*.vcd",
+    "vhdl_ls.toml"
+  ],
+  "Exclude": [
+    "build"
+  ],
+  "Loader": "OpenFpgaLoader",
+  "Toolchain": "Yosys",
+  "TopEntity": "OR_gate.vhd",
+  "TestBenches": [
+    "OR_gate_tb.vhd"
+  ],
+  "VHDL_Standard": "93c",
+  "GHDL_Libraries": []
+}
